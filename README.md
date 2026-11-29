@@ -6,7 +6,7 @@
 
 ⠀
 
-![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=miikering.231284521&left_color=black&right_color=black&left_text=apples%20fallen)
+![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=miikering.231284521&left_color=black&right_color=black&left_text=codes%20decrypted)
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31i7lhwa76xnx7hkbht7gojvp2ie&redirect=true">
