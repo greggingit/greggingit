@@ -14,7 +14,8 @@
   </a>
 </p>
 
-. . . . . ╰──╮<a href="https://www.glitter-graphics.com"><img src="http://dl6.glitter-graphics.net/pub/575/575266us4crzygeq.gif" width=32 height=32 border=0></a> ╭──╯ . . . . .
+. . . . . ╰──╮ <img width="38" height="45" alt="image" src="https://github.com/user-attachments/assets/577c9d32-28e1-4c12-88f3-d466542c7107" />
+ ╭──╯ . . . . .
 
 <details>
 <summary> 𝚏𝚢𝚒 </summary>
