@@ -2,7 +2,8 @@
 
 ━━━━━━━━━━━━━━━━━━━━━•°•°•❈•°•°•━━━━━━━━━━━━━━━━━━━━━━
 
-<img width="768" height="215" alt="ezgif-cropped (3)" src="https://github.com/user-attachments/assets/63bfd4f3-4bd8-4562-acf6-d6aad2254906" />
+<img width="374" height="159" alt="enigma-ulrich" src="https://github.com/user-attachments/assets/47672b9d-c88f-4a2b-a7dc-d99292c1f15b" />
+
 
 ⠀⠀
 
