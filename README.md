@@ -19,7 +19,7 @@
 
 <details>
 <summary> 𝚏𝚢𝚒 </summary>
-offtabbed or sleeping often
+often offtabbed or sleeping
 </details>
 <details>
 <summary> 𝚍𝚗𝚒 </summary>
