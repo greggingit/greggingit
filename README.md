@@ -2,10 +2,9 @@
 
 ━━━━━━━━━━━━━━━━━━━━━•°•°•❈•°•°•━━━━━━━━━━━━━━━━━━━━━━
 
-<img width="374" height="159" alt="enigma-ulrich" src="https://github.com/user-attachments/assets/47672b9d-c88f-4a2b-a7dc-d99292c1f15b" />
+<img width="372" height="121" alt="enigma-ulrich-ezgif com-crop" src="https://github.com/user-attachments/assets/c7be6405-f2fb-47ca-8d5f-189c35d87d13" />
 
-
-⠀⠀
+⠀
 
 ![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=miikering.231284521&left_color=black&right_color=black&left_text=apples%20fallen)
 
