@@ -14,7 +14,7 @@
   </a>
 </p>
 
-. . . . . ╰──╮ <img width="38" height="45" alt="image" src="https://github.com/user-attachments/assets/577c9d32-28e1-4c12-88f3-d466542c7107" />
+. . . . . ╰──╮ <img width="28" height="35" alt="image" src="https://github.com/user-attachments/assets/577c9d32-28e1-4c12-88f3-d466542c7107" />
  ╭──╯ . . . . .
 
 <details>
