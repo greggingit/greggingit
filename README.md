@@ -19,11 +19,11 @@
 
 <details>
 <summary> 𝚏𝚢𝚒 </summary>
-ᴏꜰᴛᴇɴ ᴏꜰꜰᴛᴀʙ || ᴘʟᴇᴀꜱᴇ ᴀᴘᴘʀᴏᴀᴄʜ ꜰɪʀꜱᴛ, ɪ'ᴍ ᴠᴇʀʏ ꜱʜʏ & ᴀᴡᴋᴡᴀʀᴅ
+offtabbed or sleeping often
 </details>
 <details>
 <summary> 𝚍𝚗𝚒 </summary>
-ᴜɴᴅᴇʀ 16 ɪᴡᴄ || ᴊᴜꜱᴛ ᴅᴏɴ'ᴛ ʙᴇ ᴀ ᴡᴇɪʀᴅᴏ
+under 16 iwec
 </details>
 
 <img width="249" height="106" alt="enigma-ulrich (1)" src="https://github.com/user-attachments/assets/b8a26e5b-9c85-4e4e-946b-2f8867e7b78b" />
