@@ -2,7 +2,8 @@
 
 ━━━━━━━━━━━━━━━━━━━━━•°•°•❈•°•°•━━━━━━━━━━━━━━━━━━━━━━
 
-<img width="400" height="167" alt="1213-ezgif com-resize" src="https://github.com/user-attachments/assets/9d25e31c-6f5f-46f2-96d5-b357146f5948" />
+<img width="600" height="251" alt="1213-ezgif com-resize" src="https://github.com/user-attachments/assets/9d25e31c-6f5f-46f2-96d5-b357146f5948" />
+
 ⠀
 
 ![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=miikering.231284521&left_color=black&right_color=black&left_text=codes%20decrypted)
