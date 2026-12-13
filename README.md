@@ -2,7 +2,8 @@
 
 ━━━━━━━━━━━━━━━━━━━━━•°•°•❈•°•°•━━━━━━━━━━━━━━━━━━━━━━
 
-<img width="720" height="247" alt="adler" src="https://github.com/user-attachments/assets/fc53fe0c-3e2f-4320-b117-c10cf5d5344e" />
+
+[ANI_LAFP_Loop.webm](https://github.com/user-attachments/assets/fa1435ac-ddff-4f95-9613-d1a6efcf0e5e)
 
 ⠀
 
